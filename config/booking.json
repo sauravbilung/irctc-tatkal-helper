@@ -1,0 +1,27 @@
+{
+  "irctcUsername": "YOUR_IRCTC_USERNAME",
+  "irctcPassword": "YOUR_IRCTC_PASSWORD",
+
+  "fromStation": "VSKP",
+  "toStation": "SBC",
+  "journeyDate": "16-05-2026",
+  "quota": "TATKAL",
+  "travelClass": "3A",
+
+  "passengers": [
+    {
+      "name": "Passenger One",
+      "age": 30,
+      "gender": "Male",
+      "berthPreference": "Lower"
+    },
+    {
+      "name": "Passenger Two",
+      "age": 28,
+      "gender": "Female",
+      "berthPreference": "No preference"
+    }
+  ],
+
+  "paymentMode": "UPI"
+}
